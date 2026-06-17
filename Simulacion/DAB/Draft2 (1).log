@@ -1,0 +1,24 @@
+LTspice 26.0.1 for Windows
+Circuit: C:\Users\cirov\OneDrive\Documents\MATERIAS\E.Ind\TPFI\Simulacion\DAB\Draft2 (1).net
+Start Time: Wed Jun 17 17:28:33 2026
+Options:method=gear reltol=0.01 abstol=1e-5 vntol=1e-4 trtol=10 itl1=500 itl4=50 gmin=1e-11
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = Gear
+gmin = 1e-11
+abstol = 1e-05
+reltol = 0.01
+trtol = 10
+volttol = 0.0001
+Per .tran options, skipping operating point for transient analysis.
+
+Simulation stopped by user.
+Total elapsed time: 42.129 seconds.
+
+Files loaded:
+C:\Users\cirov\OneDrive\Documents\MATERIAS\E.Ind\TPFI\Simulacion\DAB\Draft2 (1).net
+C:\Users\cirov\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\cirov\OneDrive\Documents\MATERIAS\E.Ind\TPFI\Simulacion\DAB\IGBT_1200V_TRENCHSTOP_IGBT7_H7_L1.lib
+
